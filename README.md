@@ -17,3 +17,7 @@ A single-page site (`index.html`, no build step) for the workshop at Columbia Un
 ## Editing
 
 The program, organizers and organism cards are short arrays near the bottom of `index.html` (`D`, `P` and `T`). Edit those and the page updates.
+
+## Images
+
+All images are stored in `img/`, copied from Wikimedia Commons. The Haeckel plates are public domain; the photos are under CC0, CC BY or CC BY-SA licenses, which require the credits shown on each card and in the "Image credits" section. Keep those credits if you change or reuse an image.

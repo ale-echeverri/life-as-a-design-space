@@ -161,7 +161,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 </div>
 <figure>
 <div class="arch">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Haeckel_Cyrtoidea.jpg/1280px-Haeckel_Cyrtoidea.jpg" width="1280" height="1813" alt="Ernst Haeckel's engraving of radiolarians: lace-like silica skeletons with spines, domes and lattices, drawn in white on black">
+<img src="img/radiolarians-cyrtoidea.jpg" width="1280" height="1813" alt="Ernst Haeckel's engraving of radiolarians: lace-like silica skeletons with spines, domes and lattices, drawn in white on black">
 <svg class="corner l" aria-hidden="true"><use href="#curl"/></svg><svg class="corner r" aria-hidden="true"><use href="#curl"/></svg>
 </div>
 <figcaption><b>Pl. 31</b> &nbsp;Radiolarians, from Ernst Haeckel's <i>Art Forms in Nature</i> (1904). Single-celled organisms that build glass skeletons, and one of art nouveau's favorite sources.</figcaption>
@@ -186,7 +186,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 </div>
 <figure>
 <blockquote>Three days to turn many fields' ideas of biomimicry into one shared framework, and one paper.</blockquote>
-<div class="arch"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Reticulate_venation_on_sunlit_Ficus_green_leaf_macro.jpg/960px-Reticulate_venation_on_sunlit_Ficus_green_leaf_macro.jpg" width="960" height="723" alt="Close-up of a sunlit fig leaf showing its fine network of veins"></div>
+<div class="arch"><img loading="lazy" src="img/leaf-veins.jpg" width="960" height="723" alt="Close-up of a sunlit fig leaf showing its fine network of veins"></div>
 <figcaption>Leaf veins: a transport network that keeps working when one vein is cut.</figcaption>
 </figure>
 </div>
@@ -276,7 +276,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 
 <script>
 {
-const WM=(path,file,w)=>`https://upload.wikimedia.org/wikipedia/commons/thumb/${path}/${file}/${w}px-${file}`;
+const LOCAL={"Octopus_vulgaris_02.JPG":"octopus.jpg","Sun_Star_Tube_Feet_(2397391824).jpg":"sea-star-tube-feet.jpg","Gecko_foot_on_glass.JPG":"gecko-foot.jpg","Common_Kingfisher_Alcedo_atthis.jpg":"kingfisher.jpg","Water_droplets_in_a_lotus_leaf.JPG":"lotus-droplets.jpg","Haeckel_Basimycetes.jpg":"fungi-basimycetes.jpg","Haeckel_Spumellaria.jpg":"radiolarians-spumellaria.jpg","Haeckel_Discomedusae_8.jpg":"jellyfish-discomedusae.jpg","Haeckel_Ophiodea.jpg":"brittle-stars-ophiodea.jpg","Haeckel_Diatomea.jpg":"diatoms-diatomea.jpg"};
+// images are stored in img/ (downloaded from Wikimedia Commons; see the credits list)
+const WM=(path,file)=>'img/'+LOCAL[decodeURIComponent(file)];
 const PAGE=file=>`https://commons.wikimedia.org/wiki/File:${file}`;
 const HAECKEL="Ernst Haeckel, Art Forms in Nature (1904). Public domain";
 // [key, name, label, text, image path, file, width, height, alt, credit]
