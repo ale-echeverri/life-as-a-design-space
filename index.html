@@ -4,84 +4,108 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Life as a Design Space</title>
-<meta name="claude:search" content="Website for a three-day workshop at Columbia University on biomimicry and generative AI, with the program, panels, organizers, venue and registration. Illustrated like a deep-sea poster with an octopus, a sea star, a gecko and a kingfisher. A conference or event landing page.">
+<meta name="claude:search" content="Website for a workshop at Columbia University on biomimicry and generative AI, with the program, panels, organizers, venue and registration. Light, airy material-ecology look: pearl-white backgrounds, translucent amber and honey accents, thin serif type and very fine generative line drawings of a nautilus shell, a leaf, an octopus arm, a sea star, gecko setae, a kingfisher beak, a lotus leaf surface and mycelium. A conference or event landing page.">
 <meta name="description" content="Life as a Design Space: Mapping Biological Strategies to Human Problems. A workshop at Columbia University, New York, April 28 to May 1, 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---sea:#0c2f38;--deep:#071d24;--foam:#f3efe6;--ink:light-dark(#10262c,#e9f1ef);--bg:light-dark(#f6f2ea,#0a1f26);--card:light-dark(#ffffff,#102b33);--line:light-dark(#d9d2c4,#1f4450);
---coral:#ff7a59;--king:#26a3d4;--gold:#f2c14e;--muted:light-dark(#4d6268,#a9bfc2)}
+--paper:light-dark(#fbfaf7,#121110);--paper2:light-dark(#f5f2ec,#181614);--plate:light-dark(#ffffff,#151412);
+--ink:light-dark(#2b2824,#eeeae2);--muted:light-dark(#837c71,#a9a397);--line:light-dark(#e9e3d8,#2d2a26);
+--honey:light-dark(#dcbc82,#bfa06a);--deep:light-dark(#8f7b58,#d2bf98);--amber:light-dark(#c98a35,#e3ad62);
+--glow:light-dark(rgba(232,178,96,.16),rgba(227,173,98,.10));
+--serif:"Cormorant Garamond",Garamond,Georgia,serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0 0 .4em}
-h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:24px}
-p{margin:0 0 1em;max-width:68ch}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 16px/1.75 Inter,system-ui,sans-serif;overflow-x:clip}
+b{font-weight:500}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05;margin:0 0 .4em;letter-spacing:-.005em}
+h2{font-size:clamp(40px,5vw,60px)}h3{font-size:26px;font-weight:400}
+h2 i,h1 i{font-style:italic;color:var(--amber)}
+p{margin:0 0 1em;max-width:64ch}
 a{color:inherit}
-img,svg{max-width:100%}
-.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.draft{background:var(--gold);color:#1d1a10;text-align:center;font-size:14px;padding:6px 16px}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(6px);color:var(--foam)}
-nav .wrap{display:flex;gap:18px;align-items:center;padding:10px max(5vw,16px);overflow-x:auto}
-nav b{font-family:"DM Serif Display",serif;font-weight:400;font-size:20px;white-space:nowrap;margin-right:auto}
-nav a{text-decoration:none;font-size:15px;white-space:nowrap;padding:10px 2px;opacity:.85}
-nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:6px}
-.hero{background:radial-gradient(120% 90% at 70% 20%,#14505c 0%,var(--sea) 45%,var(--deep) 100%);color:var(--foam);position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(16px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(44px,6.4vw,80px);margin-bottom:.25em}
-.hero .sub{font-size:clamp(18px,2vw,22px);color:#cfe3e2;margin-bottom:1.4em}
-.when{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:17px;margin-bottom:1.6em}
-.when span{display:flex;flex-direction:column}.when small{color:#9fc3c4;font-size:14px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;background:var(--coral);color:#25110a;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
-.btn.ghost{background:transparent;color:var(--foam);border:1.5px solid #8fb9bb}
-.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.hero svg{width:100%;height:auto;display:block}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero svg{max-width:520px;margin:0 auto}}
-.q{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,5vw,72px)}
-.q blockquote{margin:0;font-family:"DM Serif Display",serif;font-size:clamp(26px,3vw,36px);line-height:1.2;color:var(--sea)}
-:root[data-theme=dark] .q blockquote{color:#bfe1e3}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .q blockquote{color:#bfe1e3}}
-.aims{display:grid;gap:14px;margin-top:8px}
-.aims div{border-top:2px solid var(--line);padding-top:12px}
-.aims b{display:block;font-size:17px}
-@media(max-width:820px){.q{grid-template-columns:1fr}}
-.teachers{background:var(--sea);color:var(--foam)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:28px}
-.t{background:#0f3b45;border-radius:18px;padding:20px 20px 22px;display:flex;flex-direction:column}
-.t svg{height:150px;width:100%;margin-bottom:10px}
-.t h3{color:#fff}.t .lab{color:var(--gold);font-size:14px;margin-bottom:6px}
-.t p{color:#d3e6e5;font-size:15.5px;margin:0}
-.lead{color:#cfe3e2;font-size:18px}
-.days{display:grid;gap:22px;margin-top:28px}
-.day{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.day h3{margin:0}.day .d{color:var(--muted);font-size:15px}
-.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin-top:8px}
-.open{background:#ffe2d8;color:#7a2a14}.closed{background:#d6ecf5;color:#0b4a63}.opt{background:#f6e7bd;color:#5c4510}
+.band{padding-block:clamp(56px,8vw,120px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.eyebrow{font-size:11.5px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;display:block}
+.draft{background:light-dark(#f7eedd,#2a2216);color:var(--deep);text-align:center;font-size:12.5px;letter-spacing:.04em;padding:7px 16px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:26px;align-items:center;padding:12px max(5vw,16px);overflow-x:auto}
+nav b{font-family:var(--serif);font-weight:400;font-size:21px;white-space:nowrap;margin-right:auto}
+nav a{text-decoration:none;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;padding:10px 0;color:var(--muted)}
+nav a:hover,nav a:focus-visible{color:var(--amber)}
+svg.art{display:block;width:100%;height:auto;fill:none;stroke:currentColor;stroke-width:.6;stroke-linecap:round;stroke-linejoin:round;color:var(--ink)}
+svg.art .sg{stroke:var(--honey)}svg.art .ac{stroke:var(--amber)}svg.art .fd{fill:currentColor;stroke:none}svg.art .fa{fill:var(--amber);stroke:none}
+svg.art .fh{fill:var(--amber);fill-opacity:.07}
+svg.art text{fill:var(--muted);stroke:none;font:italic 300 9px var(--serif)}
+svg.art .grid{stroke:var(--line);stroke-width:.4}
+.draw{stroke-dasharray:1;animation:draw 3.6s cubic-bezier(.4,0,.2,1) both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.hero{background:radial-gradient(60% 70% at 78% 40%,var(--glow),transparent 70%),radial-gradient(40% 50% at 10% 90%,light-dark(rgba(220,188,130,.10),transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center}
+.hero h1{font-size:clamp(58px,8.4vw,116px);line-height:.9;margin-bottom:.32em}
+.hero .sub{font-family:var(--serif);font-weight:300;font-size:clamp(22px,2.3vw,28px);line-height:1.35;color:var(--muted);margin-bottom:1.6em;max-width:30ch}
+.when{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:32px}
+.when span{padding:13px 28px 13px 0;font-size:15px}.when span+span{padding-left:22px;border-left:1px solid var(--line)}
+.when small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:560px){.when{grid-template-columns:1fr}.when span+span{border-left:0;border-top:1px solid var(--line);padding-left:0}}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 26px;border:1px solid var(--ink);background:transparent;color:var(--ink);font-size:12px;font-weight:400;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;margin:0 10px 10px 0;border-radius:999px;transition:background .3s,color .3s,border-color .3s}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn:hover{background:var(--amber);border-color:var(--amber);color:#fff}
+.btn:focus-visible,nav a:focus-visible{outline:1.5px solid var(--amber);outline-offset:3px}
+figure{margin:0}
+.plate{background:color-mix(in srgb,var(--plate) 70%,transparent);border:1px solid var(--line);padding:clamp(12px,2vw,26px);backdrop-filter:blur(2px)}
+figcaption{font-family:var(--serif);font-style:italic;font-weight:300;font-size:17px;color:var(--muted);margin-top:14px;line-height:1.4}
+figcaption b{font-style:normal;font-weight:500;color:var(--amber);letter-spacing:.06em}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero figure{max-width:560px}}
+.q{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,6vw,96px);align-items:start}
+.q blockquote{margin:0 0 28px;font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(28px,3vw,38px);line-height:1.18}
+.aims{counter-reset:a;margin-top:32px}
+.aims div{border-top:1px solid var(--line);padding:18px 0 18px 52px;position:relative}
+.aims div::before{counter-increment:a;content:counter(a,upper-roman);position:absolute;left:0;top:12px;font-family:var(--serif);font-style:italic;font-size:26px;color:var(--amber)}
+.aims b{display:block}
+@media(max-width:820px){.q{grid-template-columns:1fr}.q figure{max-width:340px}}
+.tint{background:var(--paper2)}
+.lead{font-family:var(--serif);font-weight:300;font-size:24px;line-height:1.35;color:var(--muted);max-width:44ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1px;margin-top:40px;background:var(--line);border:1px solid var(--line)}
+.t{background:var(--plate);padding:26px;display:flex;flex-direction:column;background-image:radial-gradient(70% 50% at 50% 30%,var(--glow),transparent 70%)}
+.t svg{aspect-ratio:4/3;margin-bottom:20px}
+.t .lab{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:12px;margin-bottom:8px}
+.t .lab span:last-child{color:var(--amber)}
+.t h3{margin-bottom:.3em}
+.t p{font-size:15px;color:var(--muted);margin:0}
+.days{margin-top:40px;border-top:1px solid var(--honey)}
+.day{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px;padding:30px 0;border-bottom:1px solid var(--line)}
+.day .num{font-family:var(--serif);font-weight:300;font-size:72px;line-height:.9;font-style:italic;color:var(--amber)}
+.day .num small{display:block;font-style:normal;font-family:Inter,sans-serif;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.day h3{margin:10px 0 4px}
+.day .d{color:var(--muted);font-size:14px}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;margin-top:10px;color:var(--muted)}
+.tag::before{content:"";width:9px;height:9px;border-radius:50%;border:1px solid var(--honey)}
+.tag.open::before{background:var(--amber);border-color:var(--amber)}.tag.closed::before{background:var(--honey)}
 .sl{list-style:none;margin:0;padding:0}
-.sl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
-.sl li:last-child{border:0}.sl time{color:var(--muted);font-variant-numeric:tabular-nums;font-size:15px}
-.sl em{font-style:normal;color:var(--muted);font-size:15px;display:block}
-@media(max-width:700px){.day{grid-template-columns:1fr}.sl li{grid-template-columns:1fr;gap:0}}
-.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:24px}
-.panel{border-radius:18px;padding:22px;color:#13262b}
-.panel:nth-child(1){background:#ffd9cc}.panel:nth-child(2){background:#cfe9f4}.panel:nth-child(3){background:#f8e6b5}
-.panel small{display:block;font-weight:600;margin-bottom:6px}
-.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin-top:24px}
-.p{border-top:3px solid var(--coral);padding-top:12px}
-.p b{display:block;font-size:18px}.p span{color:var(--muted);font-size:15px;display:block}
-.logos{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.logos span{border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:500}
-.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;margin-top:20px}
-.visit div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-footer{background:var(--deep);color:#b7cfd0;font-size:15px}
+.sl li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.sl li:last-child{border:0}.sl time{color:var(--muted);font-variant-numeric:tabular-nums;font-size:14px;padding-top:1px}
+.sl em{font-style:normal;color:var(--muted);font-size:14px;display:block}
+@media(max-width:720px){.day{grid-template-columns:1fr;gap:12px}.sl li{grid-template-columns:1fr;gap:0}}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(20px,3vw,44px);margin-top:36px}
+.panel{border-top:1px solid var(--amber);padding-top:18px}
+.panel small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.panel .rn{font-family:var(--serif);font-style:italic;font-weight:300;font-size:48px;line-height:1;color:var(--honey)}
+.panel p{color:var(--muted);font-size:15px}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));column-gap:44px;margin-top:32px}
+.p{border-top:1px solid var(--line);padding:18px 0 22px}
+.p b{display:block;font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.15}.p span{color:var(--muted);font-size:14px;display:block}
+.logos{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:16px;font-family:var(--serif);font-weight:300;font-size:22px}
+.logos span+span::before{content:"·";margin-right:28px;color:var(--honey)}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(20px,3vw,44px);margin-top:32px}
+.visit div{border-top:1px solid var(--honey);padding-top:18px}
+.visit p{color:var(--muted);font-size:15px}
+@media(max-width:940px){nav b{display:none}}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px;letter-spacing:.04em}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
-.float{animation:bob 7s ease-in-out infinite}.float2{animation:bob 9s ease-in-out infinite reverse}
-@keyframes bob{50%{transform:translateY(-8px)}}
 </style>
 </head>
 <body>
@@ -91,94 +115,48 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 <header class="hero band">
 <div class="wrap">
 <div>
-<h1>Life as a Design Space</h1>
-<p class="sub">Mapping biological strategies to human problems. A workshop on biomimicry in the age of generative AI.</p>
+<span class="eyebrow">A workshop at Columbia University · New York</span>
+<h1>Life as a <i>Design</i> Space</h1>
+<p class="sub">Mapping biological strategies to human problems: biomimicry in the age of generative AI.</p>
 <div class="when">
 <span><small>When</small>April 28 to May 1, 2027</span>
-<span><small>Where</small>Columbia University, New York</span>
+<span><small>Where</small>Columbia University</span>
 <span><small>Open day</small>Thursday, April 29</span>
 </div>
-<a class="btn" href="#program">See the program</a><a class="btn ghost" href="#visit">Plan your visit</a>
+<a class="btn solid" href="#program">See the program</a><a class="btn" href="#visit">Plan your visit</a>
 </div>
-<svg viewBox="0 0 600 520" role="img" aria-labelledby="ht">
-<title id="ht">A kingfisher diving toward the sea above an octopus, a sea star and a gecko on a rock</title>
-<defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d6672"/><stop offset="1" stop-color="#0f414b"/></linearGradient>
-<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#127083"/><stop offset="1" stop-color="#06242c"/></linearGradient>
-<radialGradient id="sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe9a8"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
-<clipPath id="pane"><rect x="10" y="10" width="580" height="500" rx="40"/></clipPath>
-</defs>
-<g clip-path="url(#pane)">
-<rect width="600" height="520" fill="url(#sky)"/>
-<circle cx="470" cy="90" r="110" fill="url(#sun)"/>
-<circle cx="470" cy="90" r="34" fill="#ffe3a0"/>
-<!-- kingfisher -->
-<g class="float" transform="translate(150 70) rotate(28)">
-<path d="M0 40 C 30 10, 95 10, 120 36 C 100 52, 40 60, 0 40Z" fill="#2fb3e6"/>
-<path d="M20 44 C 50 56, 95 52, 118 38 C 98 66, 40 70, 20 44Z" fill="#f08a3c"/>
-<path d="M30 30 C 50 -10, 95 -6, 100 26 C 80 18, 55 20, 30 30Z" fill="#1d86b8"/>
-<path d="M118 34 L 182 42 L 118 44Z" fill="#202426"/>
-<circle cx="106" cy="32" r="4" fill="#0b1214"/><circle cx="107" cy="31" r="1.3" fill="#fff"/>
-<path d="M0 40 L -26 30 L -22 46Z" fill="#1d86b8"/>
-</g>
-<!-- sea -->
-<path d="M0 250 Q 75 232 150 250 T 300 250 T 450 250 T 600 250 V520 H0Z" fill="url(#water)"/>
-<path d="M0 262 Q 75 246 150 262 T 300 262 T 450 262 T 600 262" fill="none" stroke="#7fd0d8" stroke-opacity=".5" stroke-width="2"/>
-<g fill="#bfe8ec" opacity=".35"><circle cx="90" cy="320" r="4"/><circle cx="100" cy="300" r="2.5"/><circle cx="520" cy="340" r="5"/><circle cx="530" cy="315" r="3"/></g>
-<!-- octopus -->
-<g class="float2" transform="translate(330 300)">
-<ellipse cx="60" cy="40" rx="56" ry="50" fill="#e2603f"/>
-<path d="M22 18 C 40 2, 70 0, 92 14" stroke="#ff9a78" stroke-width="5" fill="none" stroke-linecap="round"/>
-<ellipse cx="42" cy="56" rx="9" ry="11" fill="#fff4e8"/><ellipse cx="80" cy="56" rx="9" ry="11" fill="#fff4e8"/>
-<circle cx="44" cy="58" r="5" fill="#1a1a1a"/><circle cx="82" cy="58" r="5" fill="#1a1a1a"/>
-<g fill="none" stroke="#e2603f" stroke-width="14" stroke-linecap="round">
-<path d="M18 74 C -10 110, 0 150, -30 168"/><path d="M38 84 C 30 130, 50 150, 34 190"/><path d="M60 88 C 64 130, 90 150, 86 192"/><path d="M84 84 C 110 120, 130 130, 150 168"/><path d="M100 70 C 140 90, 160 80, 178 110"/></g>
-<g fill="#ffc2ad"><circle cx="-6" cy="132" r="3"/><circle cx="-16" cy="150" r="3"/><circle cx="40" cy="140" r="3"/><circle cx="44" cy="162" r="3"/><circle cx="78" cy="146" r="3"/><circle cx="86" cy="168" r="3"/><circle cx="122" cy="132" r="3"/><circle cx="138" cy="150" r="3"/></g>
-</g>
-<!-- rocks -->
-<path d="M0 430 C 60 400, 140 396, 230 420 C 300 440, 330 470, 340 520 H0Z" fill="#0a2e36"/>
-<path d="M0 430 C 60 400, 140 396, 230 420" fill="none" stroke="#2b6670" stroke-width="3"/>
-<path d="M360 520 C 380 470, 470 450, 600 460 V520Z" fill="#082730"/>
-<!-- sea star -->
-<g transform="translate(470 455) rotate(-12)">
-<path d="M0 -46 L 13 -14 L 46 -12 L 20 9 L 29 42 L 0 23 L -29 42 L -20 9 L -46 -12 L -13 -14Z" fill="#ff7a59" stroke="#ffb08f" stroke-width="3" stroke-linejoin="round"/>
-<g fill="#ffd1bd"><circle cx="0" cy="-26" r="3"/><circle cx="24" cy="-8" r="3"/><circle cx="16" cy="22" r="3"/><circle cx="-16" cy="22" r="3"/><circle cx="-24" cy="-8" r="3"/><circle cx="0" cy="2" r="4"/></g>
-</g>
-<!-- gecko -->
-<g transform="translate(70 392) rotate(-8)">
-<path d="M0 20 C 30 0, 90 0, 120 16 C 140 26, 160 22, 172 14 C 160 34, 136 40, 116 34 C 90 40, 30 40, 0 20Z" fill="#9bd36a"/>
-<path d="M-26 18 C -14 6, -2 8, 4 16 C -2 28, -16 30, -26 18Z" fill="#9bd36a"/>
-<circle cx="-14" cy="15" r="3.4" fill="#16220d"/>
-<g fill="#7bb84b"><circle cx="40" cy="18" r="5"/><circle cx="62" cy="14" r="5"/><circle cx="84" cy="18" r="5"/></g>
-<g stroke="#9bd36a" stroke-width="7" stroke-linecap="round" fill="none"><path d="M22 28 L 10 46"/><path d="M28 10 L 16 -6"/><path d="M100 30 L 114 48"/><path d="M104 10 L 118 -4"/></g>
-<g fill="#c9ef9f"><circle cx="8" cy="49" r="5"/><circle cx="14" cy="-9" r="5"/><circle cx="116" cy="51" r="5"/><circle cx="120" cy="-7" r="5"/></g>
-</g>
-</g>
-</svg>
+<figure class="plate">
+<svg class="art" id="nautilus" role="img" aria-labelledby="nt"><title id="nt">Line drawing of a nautilus shell cut in half, showing its chambers growing in a logarithmic spiral</title></svg>
+<figcaption><b>Pl. I</b> &nbsp;Nautilus in section. Each chamber is a scaled copy of the one before it, so the shell grows without changing shape.</figcaption>
+</figure>
 </div>
 </header>
 
-<section id="about" class="band">
+<section id="about" class="band" style="padding-top:clamp(24px,3vw,48px)">
 <div class="wrap q">
 <div>
-<h2>What does it mean to learn from nature?</h2>
+<span class="eyebrow">About</span>
+<h2>What does it mean to <i>learn</i> from nature?</h2>
 <p>People have borrowed from living things for a long time: shells for structures, feet for adhesives, roots for networks. Each borrowing used to depend on a person noticing a useful resemblance and turning it into a design. Generative AI changes that. Machines can now search across biological forms, behaviors and engineered objects at a scale no person can, and that exposes an old ambiguity. Is visual resemblance enough? Must a design reproduce the same mechanism, or solve a related problem under similar constraints?</p>
 <p>Engineers, biologists, statisticians and machine-learning researchers have answered these questions separately. This workshop brings them into one room, with designers, industry partners, editors and funders, to build a shared answer.</p>
-</div>
-<div>
-<blockquote>Three days to turn many fields' ideas of biomimicry into one shared framework, and one paper.</blockquote>
 <div class="aims">
 <div><b>A shared definition</b>Precise enough to operationalize, reconciling the engineering, biological and statistical senses of the term.</div>
 <div><b>A synthesis paper</b>A cross-disciplinary synthesis of biomimicry across fields, concepts and examples, started together at the workshop.</div>
 <div><b>Lasting collaborations</b>Time for informal conversation, so new projects continue after everyone flies home.</div>
 </div>
 </div>
+<figure>
+<blockquote>Three days to turn many fields' ideas of biomimicry into one shared framework, and one paper.</blockquote>
+<svg class="art" id="leaf" role="img" aria-labelledby="lt"><title id="lt">Line drawing of a leaf and its branching veins</title></svg>
+<figcaption><b>Pl. II</b> &nbsp;Leaf venation: a transport network that keeps working when a vein is cut.</figcaption>
+</figure>
 </div>
 </section>
 
-<section id="teachers" class="band teachers">
+<section id="teachers" class="band tint">
 <div class="wrap">
-<h2>Nature's designs</h2>
+<span class="eyebrow">Nature's designs</span>
+<h2>Six <i>teachers</i></h2>
 <p class="lead">A few of the organisms whose strategies people have already put to work, and the questions they raise for generative design.</p>
 <div class="grid" id="tgrid"></div>
 </div>
@@ -186,7 +164,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 
 <section id="program" class="band">
 <div class="wrap">
-<h2>Program</h2>
+<span class="eyebrow">Program</span>
+<h2>Four days in <i>New York</i></h2>
 <p>Times are Eastern. Thursday is open to Columbia faculty and students and to students from across the New York area, including CUNY, NYU and Stony Brook. Friday is a closed working day for about twenty participants.</p>
 <div class="days" id="days"></div>
 </div>
@@ -194,29 +173,32 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 
 <section id="panels" class="band" style="padding-top:0">
 <div class="wrap">
-<h2>Thursday's panels</h2>
+<span class="eyebrow">Thursday's panels</span>
+<h2>Three <i>conversations</i></h2>
 <p>Each panel has three 15-minute talks and a moderated discussion. Speakers will be announced here once confirmed.</p>
 <div class="panels">
-<div class="panel"><small>Panel 1 · 9:30</small><h3>Biology: form, function and mimicry</h3><p>How organisms solve shared problems in different ways, and when resemblance reflects a shared mechanism.</p></div>
-<div class="panel"><small>Panel 2 · 11:00</small><h3>Manufacturing: materials, engineering and design</h3><p>From mycelium building materials to adhesives and structures: carrying biological strategies into things people make.</p></div>
-<div class="panel"><small>Panel 3 · 13:30</small><h3>Data, AI and play: generative design</h3><p>Can generative models recover, or improve on, evolution's designs, and how should we evaluate what they propose?</p></div>
+<div class="panel"><div class="rn">I</div><small>Panel 1 · 9:30</small><h3>Biology: form, function and mimicry</h3><p>How organisms solve shared problems in different ways, and when resemblance reflects a shared mechanism.</p></div>
+<div class="panel"><div class="rn">II</div><small>Panel 2 · 11:00</small><h3>Manufacturing: materials, engineering and design</h3><p>From mycelium building materials to adhesives and structures: carrying biological strategies into things people make.</p></div>
+<div class="panel"><div class="rn">III</div><small>Panel 3 · 13:30</small><h3>Data, AI and play: generative design</h3><p>Can generative models recover, or improve on, evolution's designs, and how should we evaluate what they propose?</p></div>
 </div>
 </div>
 </section>
 
-<section id="people" class="band" style="background:light-dark(#efe8da,#0d262d)">
+<section id="people" class="band tint">
 <div class="wrap">
-<h2>Organizers</h2>
-<p>Five CIFAR Global Scholars from four CIFAR programs.</p>
+<span class="eyebrow">Organizers</span>
+<h2>Five <i>CIFAR</i> Global Scholars</h2>
+<p>From four CIFAR programs.</p>
 <div class="people" id="ppl"></div>
-<h3 style="margin-top:40px">Supported by</h3>
+<span class="eyebrow" style="margin-top:44px">Supported by</span>
 <div class="logos"><span>CIFAR</span><span>Columbia University Department of Statistics</span><span>Columbia Data Science Institute</span></div>
 </div>
 </section>
 
 <section id="visit" class="band">
 <div class="wrap">
-<h2>Plan your visit</h2>
+<span class="eyebrow">Visit</span>
+<h2>Plan your <i>visit</i></h2>
 <div class="visit">
 <div><h3>Venue</h3><p>Columbia University, New York. The building and room will be posted here once booked.</p></div>
 <div><h3>Getting there</h3><p>New York is served by JFK, LaGuardia and Newark airports, and by Amtrak at Penn Station. Invited participants will receive travel and hotel details from the organizers.</p></div>
@@ -231,13 +213,114 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 
 <script>
 {
+const f=n=>(+n).toFixed(1);
+const pl=pts=>'M'+pts.map(p=>f(p[0])+' '+f(p[1])).join('L');
+const rng=s=>()=>((s=Math.imul(s^s>>>15,1|s)+0x6D2B79F5|0,((s^s>>>7)>>>0)%100000)/100000);
+const qb=(a,c,b,t)=>[(1-t)*(1-t)*a[0]+2*(1-t)*t*c[0]+t*t*b[0],(1-t)*(1-t)*a[1]+2*(1-t)*t*c[1]+t*t*b[1]];
+const C=(x,y,r,cls='')=>`<circle cx="${f(x)}" cy="${f(y)}" r="${f(r)}"${cls?` class="${cls}"`:''}/>`;
+const grid=(w,h,s)=>{let g='';for(let x=s;x<w;x+=s)g+=`M${x} 0V${h}`;for(let y=s;y<h;y+=s)g+=`M0 ${y}H${w}`;return `<path class="grid" d="${g}"/>`};
+const set=(id,vb,inner)=>{const e=document.getElementById(id);e.setAttribute('viewBox',vb);e.insertAdjacentHTML('beforeend',inner)};
+
+// Plate I: nautilus in section
+{
+const b=.1765,T=6*Math.PI-.25,a=220/Math.exp(b*T),cx=0,cy=0;
+const P=t=>{const r=a*Math.exp(b*t);return [cx+r*Math.cos(t),cy-r*Math.sin(t)]};
+const sp=[];for(let t=.6;t<=T;t+=.03)sp.push(P(t));
+const outer=[];for(let t=T-2*Math.PI;t<=T;t+=.03)outer.push(P(t));
+let sep='',siph=[],cham='';
+let prev=null;
+for(let t=2*Math.PI+.5;t<T-2.0;t+=.36){
+  const o=P(t),i=P(t-2*Math.PI),m=[(o[0]+i[0])/2,(o[1]+i[1])/2],len=Math.hypot(o[0]-i[0],o[1]-i[1]);
+  const tg=[Math.sin(t),Math.cos(t)],c=[m[0]+tg[0]*len*.32,m[1]+tg[1]*len*.32];
+  sep+=`M${f(o[0])} ${f(o[1])}Q${f(c[0])} ${f(c[1])} ${f(i[0])} ${f(i[1])}`;
+  siph.push(qb(o,c,i,.62));
+}
+// translucent chambers: every other chamber softly filled
+{const ts=[];for(let t=2*Math.PI+.5;t<T-2.0;t+=.36)ts.push(t);
+ for(let k=0;k<ts.length-1;k+=2){const t0=ts[k],t1=ts[k+1],pts=[];
+  for(let t=t0;t<=t1+1e-6;t+=.02)pts.push(P(t));for(let t=t1;t>=t0-1e-6;t-=.02)pts.push(P(t-2*Math.PI));
+  cham+=pl(pts)+'Z'}}
+const ap=[P(T),P(T-2*Math.PI)];
+let growth='';for(let t=T-2.1;t<T;t+=.06){const o=P(t),i=P(t-2*Math.PI);growth+=`M${f(o[0])} ${f(o[1])}L${f(o[0]+(i[0]-o[0])*.07)} ${f(o[1]+(i[1]-o[1])*.07)}`}
+const xs=sp.map(p=>p[0]),ys=sp.map(p=>p[1]),pad=34,X0=Math.min(...xs)-pad,Y0=Math.min(...ys)-pad,W=Math.max(...xs)+pad-X0,H=Math.max(...ys)+pad+18-Y0;
+set('nautilus',`${f(X0)} ${f(Y0)} ${f(W)} ${f(H)}`,
+ `<g transform="translate(${f(X0)} ${f(Y0)})">${grid(W,H,25)}</g>`+
+ `<path class="fh" d="${pl(outer)}Z" stroke="none"/><path class="fh" d="${cham}" stroke="none" style="fill-opacity:.12"/>`+
+ `<circle class="sg" cx="${cx}" cy="${cy}" r="${f(Math.min(W,H)/2-6)}" stroke-dasharray="1 5"/><path class="sg" d="M${f(X0)} ${cy}H${f(X0+W)}M${cx} ${f(Y0)}V${f(Y0+H)}" stroke-dasharray="1 4"/>`+
+ `<path class="draw" pathLength="1" d="${pl(sp)}" stroke-width="1.1"/>`+
+ `<path d="M${f(ap[0][0])} ${f(ap[0][1])}L${f(ap[1][0])} ${f(ap[1][1])}" stroke-width="1.1"/>`+
+ `<path d="${sep}" stroke-width=".6"/><path class="sg" d="${growth}" stroke-width=".5"/>`+
+ `<path class="ac" d="${pl(siph)}" stroke-dasharray="2 3"/>`+siph.map(p=>C(p[0],p[1],1.5,'fa')).join('')+
+ `<text x="${f(X0+16)}" y="${f(Y0+H-12)}" style="font-size:15px">r = a · e<tspan dy="-6" style="font-size:11px">bθ</tspan></text><text x="${f(X0+W-16)}" y="${f(Y0+H-12)}" text-anchor="end" style="font-size:13px">siphuncle</text>`);
+}
+
+// Plate II: leaf venation
+{
+const W=300,H=430,x0=150,yB=392,yT=26,L=yB-yT;
+const Y=t=>yB-t*L,Wd=t=>118*Math.pow(Math.sin(Math.PI*Math.min(t,1)),.85)*(1-.3*t);
+const left=[],right=[];for(let t=0;t<=1.0001;t+=.01){left.push([x0-Wd(t),Y(t)]);right.push([x0+Wd(t),Y(t)])}
+let veins='',ter='';const vs=[];
+for(let i=0;i<10;i++){const t0=.07+i*.085,t1=Math.min(.99,t0+.13);
+  for(const s of[-1,1]){const p0=[x0,Y(t0)],p1=[x0+s*Wd(t1)*.93,Y(t1)],c=[x0+s*Wd(t0)*.62,Y(t0)-6];
+    veins+=`M${f(p0[0])} ${f(p0[1])}Q${f(c[0])} ${f(c[1])} ${f(p1[0])} ${f(p1[1])}`;vs.push({s,i,p0,c,p1})}}
+for(const s of[-1,1]){const v=vs.filter(q=>q.s===s);for(let i=0;i<v.length-1;i++)for(const u of[.35,.55,.75]){const A=qb(v[i].p0,v[i].c,v[i].p1,u),B=qb(v[i+1].p0,v[i+1].c,v[i+1].p1,u-.12);ter+=`M${f(A[0])} ${f(A[1])}L${f(B[0])} ${f(B[1])}`}}
+const outline=pl(left)+pl(right.slice().reverse()).replace('M','L')+'Z';
+set('leaf',`0 0 ${W} ${H}`,
+ `<path class="fh" d="${outline}" stroke="none"/><path class="draw" pathLength="1" d="${outline}" stroke-width="1"/>`+
+ `<path d="M${x0} ${yB+30}L${x0} ${yT}" stroke-width="1"/><path d="${veins}" stroke-width=".6"/><path class="sg" d="${ter}" stroke-width=".45"/>`+
+ `<text x="${x0+10}" y="${yB+26}">petiole</text>`);
+}
+
 const ART={
-octopus:`<svg viewBox="0 0 200 150" aria-hidden="true"><ellipse cx="100" cy="52" rx="40" ry="36" fill="#e2603f"/><ellipse cx="86" cy="62" rx="6" ry="8" fill="#fff4e8"/><ellipse cx="114" cy="62" rx="6" ry="8" fill="#fff4e8"/><circle cx="87" cy="64" r="3.5" fill="#111"/><circle cx="115" cy="64" r="3.5" fill="#111"/><g fill="none" stroke="#e2603f" stroke-width="10" stroke-linecap="round"><path d="M72 80 C 50 110, 60 130, 36 144"/><path d="M88 86 C 84 120, 96 130, 86 146"/><path d="M112 86 C 116 120, 104 130, 116 146"/><path d="M128 80 C 150 110, 140 130, 164 144"/></g></svg>`,
-star:`<svg viewBox="0 0 200 150" aria-hidden="true"><g transform="translate(100 78) rotate(8)"><path d="M0 -62 L 17 -19 L 62 -16 L 27 12 L 39 57 L 0 31 L -39 57 L -27 12 L -62 -16 L -17 -19Z" fill="#ff7a59" stroke="#ffb08f" stroke-width="4" stroke-linejoin="round"/><g fill="#ffd1bd"><circle cx="0" cy="-36" r="4"/><circle cx="33" cy="-10" r="4"/><circle cx="22" cy="30" r="4"/><circle cx="-22" cy="30" r="4"/><circle cx="-33" cy="-10" r="4"/><circle r="6"/></g></g></svg>`,
-gecko:`<svg viewBox="0 0 200 150" aria-hidden="true"><rect x="10" y="10" width="180" height="130" rx="14" fill="#174954"/><g transform="translate(30 70)"><path d="M0 10 C 30 -6, 90 -6, 116 8 C 132 16, 148 12, 158 4 C 148 22, 126 28, 110 24 C 86 28, 28 28, 0 10Z" fill="#9bd36a"/><path d="M-18 8 C -8 -2, 2 0, 6 6 C 2 16, -10 18, -18 8Z" fill="#9bd36a"/><circle cx="-9" cy="6" r="2.6" fill="#16220d"/><g stroke="#9bd36a" stroke-width="6" stroke-linecap="round"><path d="M20 18 L 8 34"/><path d="M24 2 L 12 -14"/><path d="M96 20 L 108 36"/><path d="M98 2 L 110 -12"/></g><g fill="#c9ef9f"><circle cx="6" cy="37" r="5"/><circle cx="10" cy="-17" r="5"/><circle cx="110" cy="39" r="5"/><circle cx="112" cy="-15" r="5"/></g></g></svg>`,
-king:`<svg viewBox="0 0 200 150" aria-hidden="true"><g transform="translate(22 50)"><path d="M0 40 C 30 10, 95 10, 120 36 C 100 52, 40 60, 0 40Z" fill="#2fb3e6"/><path d="M20 44 C 50 56, 95 52, 118 38 C 98 66, 40 70, 20 44Z" fill="#f08a3c"/><path d="M30 30 C 50 -10, 95 -6, 100 26 C 80 18, 55 20, 30 30Z" fill="#1d86b8"/><path d="M118 34 L 170 41 L 118 44Z" fill="#e9eef0"/><circle cx="106" cy="32" r="4" fill="#0b1214"/></g><path d="M20 128 H 180" stroke="#7fd0d8" stroke-width="2" stroke-dasharray="6 6"/></svg>`,
-lotus:`<svg viewBox="0 0 200 150" aria-hidden="true"><ellipse cx="100" cy="112" rx="78" ry="18" fill="#3f8f5a"/><g fill="#f6b9c9"><path d="M100 110 C 70 90, 72 50, 100 30 C 128 50, 130 90, 100 110Z"/><path d="M100 110 C 60 104, 44 78, 52 56 C 78 62, 96 84, 100 110Z"/><path d="M100 110 C 140 104, 156 78, 148 56 C 122 62, 104 84, 100 110Z"/></g><g fill="#d7f3ff"><circle cx="60" cy="112" r="5"/><circle cx="138" cy="108" r="4"/><circle cx="120" cy="118" r="3"/></g></svg>`,
-fungus:`<svg viewBox="0 0 200 150" aria-hidden="true"><path d="M10 120 H190" stroke="#e8dcc4" stroke-width="2"/><g fill="none" stroke="#e8dcc4" stroke-width="2" stroke-linecap="round"><path d="M100 120 C 90 132, 70 136, 40 140"/><path d="M100 120 C 110 134, 140 132, 170 142"/><path d="M80 130 C 70 140, 60 146, 54 148"/><path d="M130 132 C 136 140, 146 146, 150 148"/></g><path d="M92 120 C 92 96, 96 84, 98 74 H 104 C 106 84, 110 96, 110 120Z" fill="#efe2c9"/><path d="M58 78 C 60 40, 142 40, 144 78 C 120 86, 82 86, 58 78Z" fill="#c9773c"/><g fill="#f3d2a6"><circle cx="84" cy="60" r="5"/><circle cx="112" cy="56" r="4"/><circle cx="126" cy="70" r="3"/></g></svg>`};
+octopus(){
+  let x=14,y=34,h=.06;const N=170,c=[],s1=[],s2=[];let suck='';
+  for(let i=0;i<=N;i++){const s=i/N,w=17*(1-s)+.8,n=[-Math.sin(h),Math.cos(h)];
+    c.push([x,y]);s1.push([x+n[0]*w,y+n[1]*w]);s2.push([x-n[0]*w,y-n[1]*w]);
+    if(i%5===2&&s<.93){const r=Math.max(.8,w*.36);suck+=C(x+n[0]*w*.5,y+n[1]*w*.5,r,'ac')+C(x+n[0]*w*.5,y+n[1]*w*.5,r*.35,'fa')}
+    const st=2.5*(1-.62*s);x+=st*Math.cos(h);y+=st*Math.sin(h);h+=.006+.3*Math.pow(s,3)}
+  const body=`${pl(s1)}${pl(s2.reverse()).replace('M','L')}Z`;
+  return grid(240,180,20)+`<path class="fh" d="${body}" stroke="none"/><path d="${body}" stroke-width=".9"/><path class="sg" d="${pl(c)}" stroke-dasharray="1 3"/>`+suck;
+},
+star(){
+  const cx=120,cy=94,R=78;let out=[],feet='',groove='';
+  for(let k=0;k<5;k++){const ph=-Math.PI/2+k*2*Math.PI/5,d=[Math.cos(ph),Math.sin(ph)],p=[-d[1],d[0]];
+    const hw=u=>17*Math.pow(1-u,.85)+1.6,pt=(u,s)=>[cx+d[0]*u*R+s*p[0]*hw(u),cy+d[1]*u*R+s*p[1]*hw(u)];
+    for(let u=.16;u<=1;u+=.03)out.push(pt(u,-1));out.push([cx+d[0]*(R+3),cy+d[1]*(R+3)]);for(let u=1;u>=.16;u-=.03)out.push(pt(u,1));
+    groove+=`M${f(cx+d[0]*12)} ${f(cy+d[1]*12)}L${f(cx+d[0]*R*.95)} ${f(cy+d[1]*R*.95)}`;
+    for(let u=.24;u<.94;u+=.055)for(const s of[-.42,.42]){const q=pt(u,s);feet+=C(q[0],q[1],1.9*(1-u)+.6)}}
+  return grid(240,180,20)+`<path class="fh" d="${pl(out)}Z" stroke="none"/><path d="${pl(out)}Z" stroke-width=".9"/><path class="sg" d="${groove}" stroke-dasharray="1 3"/>${feet}<circle cx="${cx}" cy="${cy}" r="11" class="sg"/>${C(cx+7,cy-6,2.4,'fa')}`;
+},
+gecko(){
+  const r=rng(11);let d='',sp='';let top=999;
+  const br=(x,y,a,l,k)=>{const X=x+l*Math.cos(a),Y=y+l*Math.sin(a);d+=`M${f(x)} ${f(y)}L${f(X)} ${f(Y)}`;
+    if(k===0){top=Math.min(top,Y);const p=[-Math.sin(a),Math.cos(a)];sp+=`M${f(X-p[0]*2.6)} ${f(Y-p[1]*2.6)}L${f(X+p[0]*2.6)} ${f(Y+p[1]*2.6)}`;return}
+    for(const s of[-1,1])br(X,Y,a+s*(.26+r()*.18),l*.64,k-1)};
+  for(let x=38;x<=204;x+=28)br(x,160,-Math.PI/2+(r()-.5)*.25,52,4);
+  const t=top-4;let hatch='';for(let x=8;x<236;x+=7)hatch+=`M${x} ${f(t)}l-6 -8`;
+  return `<rect class="fh" x="4" y="${f(t-14)}" width="232" height="14" stroke="none"/><path class="sg" d="M4 ${f(t)}H236${hatch}"/><path d="${d}" stroke-width=".7"/><path class="ac" d="${sp}" stroke-width="1.3"/><path d="M4 162Q60 156 120 162T236 162" stroke-width=".9"/><text x="8" y="176">seta</text><text x="232" y="${f(t-18)}" text-anchor="end">surface · spatulae</text>`;
+},
+king(){
+  const up=[[70,70],[130,66],[226,90]],lo=[[70,104],[130,106],[226,90]];
+  const mid=t=>[up[0][0]*(1-t)+lo[0][0]*t,up[0][1]*(1-t)+lo[0][1]*t];
+  let con='';for(const t of[.2,.4,.6,.8]){const a=mid(t),c=[up[1][0]*(1-t)+lo[1][0]*t,up[1][1]*(1-t)+lo[1][1]*t];con+=`M${a[0]} ${f(a[1])}Q${f(c[0])} ${f(c[1])} 226 90`}
+  return grid(240,180,20)+`<path class="fh" d="M70 70Q130 66 226 90Q130 106 70 104Z" stroke="none"/><circle cx="46" cy="86" r="34" stroke-width=".9"/>${C(58,76,2.4,'fd')}<path d="M${up[0]}Q${up[1]} ${up[2]}M${lo[0]}Q${lo[1]} ${lo[2]}" stroke-width=".9"/><path class="sg" d="${con}"/><path class="ac" d="M60 62Q140 58 226 92" stroke-dasharray="3 3"/><path d="M4 150H236M140 150q10-8 20 0t20 0" class="sg"/><text x="232" y="56" text-anchor="end">500 Series nose profile</text>`;
+},
+lotus(){
+  let bumps='M8 124';const tops=[];for(let x=8;x<232;x+=12){bumps+=`a6 6 0 0 1 12 0`;tops.push(x+6)}
+  let wax='';for(const x of tops)for(const dx of[-3,0,3])wax+=`M${x+dx} ${118+Math.abs(dx)*.6}l${dx*.4} -3`;
+  let cells='';for(let x=8;x<232;x+=24)cells+=`<rect x="${x}" y="130" width="24" height="18" rx="4"/>`;
+  const cy=116-38*.94;
+  return `<path d="${bumps}" stroke-width=".9"/><path class="sg" d="${wax}"/><g class="sg">${cells}</g><circle cx="120" cy="${f(cy)}" r="38" class="ac fh" stroke-width="1" style="fill-opacity:.12"/><path class="ac" d="M96 ${f(cy-18)}a26 26 0 0 1 18 -14" /><path class="sg" d="M138 116a16 16 0 0 0 -6 -12" /><text x="232" y="64" text-anchor="end">contact angle &gt; 150°</text><text x="8" y="168">wax-coated papillae</text>`;
+},
+fungus(){
+  const r=rng(5);let tips=[{x:120,y:170,a:-Math.PI/2,p:[[120,170]]},{x:120,y:170,a:-Math.PI/2-.9,p:[[120,170]]},{x:120,y:170,a:-Math.PI/2+.9,p:[[120,170]]}],done=[];
+  for(let k=0;k<70;k++){const nx=[];for(const t of tips){t.a+=(r()-.5)*.45;t.x+=3*Math.cos(t.a);t.y+=3*Math.sin(t.a);t.p.push([t.x,t.y]);
+    if(t.x<8||t.x>232||t.y<10||t.y>172){done.push(t);continue}
+    if(r()<.05&&tips.length+nx.length<26)nx.push({x:t.x,y:t.y,a:t.a+(r()<.5?-1:1)*(.5+r()*.4),p:[[t.x,t.y]]});nx.push(t)}tips=nx}
+  const all=done.concat(tips);
+  return grid(240,180,20)+`<circle class="fh" cx="120" cy="120" r="70" stroke="none"/><path d="${all.map(t=>pl(t.p)).join('')}" stroke-width=".6"/>`+tips.map(t=>C(t.x,t.y,1.5,'fa')).join('')+`<path class="sg" d="M4 172H236"/><text x="8" y="166">hyphal tips</text>`;
+}};
+
 const T=[
 ["octopus","Octopus","Soft, distributed control","About two-thirds of an octopus's neurons sit in its arms, which sense and act with a great deal of independence. Soft robotics borrows the idea of bodies that compute locally."],
 ["star","Sea star","Decentralized design","With no central brain, a sea star coordinates hundreds of tube feet through a nerve ring and radial nerves. It is a model for systems that act together without a single controller."],
@@ -245,7 +328,8 @@ const T=[
 ["king","Kingfisher","Shape against pressure","The kingfisher's beak lets it dive with little splash. Its profile inspired the nose of Japan's 500 Series Shinkansen, which made the train quieter leaving tunnels."],
 ["lotus","Lotus leaf","Self-cleaning surfaces","Microscopic bumps coated in wax make water bead up and roll off, carrying dirt with it: the basis for superhydrophobic coatings."],
 ["fungus","Fungi and microbes","Growing materials, borrowing identities","Mycelium can be grown into building materials, and some microbes survive by mimicking their hosts' proteins. Mimicry is not only an animal story."]];
-document.getElementById('tgrid').innerHTML=T.map(([k,n,l,p])=>`<article class="t">${ART[k]}<div class="lab">${l}</div><h3>${n}</h3><p>${p}</p></article>`).join('');
+const ALT={octopus:"an octopus arm curling, with rows of suckers",star:"a sea star with five arms and rows of tube feet",gecko:"the branching hairs of a gecko's toe reaching a surface",king:"a kingfisher's head and beak, with the bullet-train nose profile traced over it",lotus:"a water droplet resting on the bumpy surface of a lotus leaf",fungus:"a branching network of fungal threads"};
+document.getElementById('tgrid').innerHTML=T.map(([k,n,l,p],i)=>`<article class="t"><svg class="art" viewBox="0 0 240 180" role="img" aria-label="Line drawing of ${ALT[k]}">${ART[k]()}</svg><div class="lab"><span>${l}</span><span>Fig. ${i+1}</span></div><h3>${n}</h3><p>${p}</p></article>`).join('');
 
 const D=[
 ["Wednesday, April 28","Travel and welcome","opt","Invited participants",[["All day","Arrivals and hotel check-in",""],["Evening","Welcome dinner","Introductions: each person names one organism that inspires their work"]]],
@@ -253,7 +337,7 @@ const D=[
 ["Friday, April 30","Working day","closed","About 20 participants",[["9:00","Framing the day",""],["9:15","Flash talks","About fifteen three-minute talks, then open discussion"],["10:45","Breakout groups: what counts as learning from nature?","Biology, manufacturing and play"],["13:15","Structured writing sprints","Teams draft the synthesis paper and a one-page concept"],["16:30","Roles, timeline and next steps",""],["17:15","Wrap-up and evaluation",""],["18:00","Happy hour and departures",""]]],
 ["Saturday, May 1","Creative day","opt","Optional; families welcome",[["Morning","A visit to MoMA and a creative lounge",""],["Afternoon","Departures",""]]]];
 const lab={open:"Open",closed:"Closed session",opt:"Invited"};
-document.getElementById('days').innerHTML=D.map(([d,n,c,w,s])=>`<div class="day"><div><div class="d">${d}</div><h3>${n}</h3><span class="tag ${c}">${c==='opt'&&d.startsWith('Sat')?'Optional':lab[c]}</span><div class="d" style="margin-top:8px">${w}</div></div><ul class="sl">${s.map(([t,a,e])=>`<li><time>${t}</time><div>${a}${e?`<em>${e}</em>`:''}</div></li>`).join('')}</ul></div>`).join('');
+document.getElementById('days').innerHTML=D.map(([d,n,c,w,s])=>{const [wd,md]=d.split(', ');return `<div class="day"><div><div class="num">${md.split(' ')[1]}<small>${wd} · ${md.split(' ')[0]}</small></div><h3>${n}</h3><span class="tag ${c}">${c==='opt'&&d.startsWith('Sat')?'Optional':lab[c]}</span><div class="d" style="margin-top:6px">${w}</div></div><ul class="sl">${s.map(([t,a,e])=>`<li><time>${t}</time><div>${a}${e?`<em>${e}</em>`:''}</div></li>`).join('')}</ul></div>`}).join('');
 
 const P=[["Alejandra Echeverri","UC Berkeley","Conservation and biocultural diversity · CIFAR Future Flourishing"],["Bianca Dumitrascu","Columbia University","Machine learning, genetics and biology · CIFAR MacMillan Multiscale Human"],["Kelsey Allen","University of British Columbia","World models, tool creation and AI for design · CIFAR Learning in Machines & Brains"],["Ottman Tertuliano","University of Pennsylvania","Cell and tissue mechanics · CIFAR MacMillan Multiscale Human"],["Amelia Barber","Research Center Borstel, Leibniz Lung Center","Microbial pathogenesis and genomics · CIFAR Fungal Kingdom"],["Gaby May Lagunes","UC Berkeley","Workshop coordinator"]];
 document.getElementById('ppl').innerHTML=P.map(([n,i,f])=>`<div class="p"><b>${n}</b><span>${i}</span><span>${f}</span></div>`).join('');
